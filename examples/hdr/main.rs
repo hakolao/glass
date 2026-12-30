@@ -236,7 +236,7 @@ impl HdrApp {
 fn params_of(choice: &ModeChoice) -> [u32; 2] {
     [
         choice.shader_mode,
-        u32::from(choice.shader_mode == 0 && !choice.format.is_srgb()),
+        u32::from(choice.shader_mode == 0 && !choice.format.has_srgb_suffix()),
     ]
 }
 
