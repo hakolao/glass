@@ -100,8 +100,8 @@ mod tests {
     fn the_two_default_formats_agree_on_srgb() {
         // A blit from an offscreen texture to the surface must not cross an sRGB boundary by
         // accident, so these two always share their sRGB-ness.
-        let srgb_texture = default_texture_format().is_srgb();
-        let srgb_surface = default_surface_format().is_srgb();
+        let srgb_texture = default_texture_format().has_srgb_suffix();
+        let srgb_surface = default_surface_format().has_srgb_suffix();
         assert_eq!(srgb_texture, srgb_surface);
     }
 }

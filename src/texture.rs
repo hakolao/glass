@@ -56,6 +56,7 @@ impl Texture {
             sample_count: 1,
             dimension: TextureDimension::D2,
             view_formats: &[],
+            texture_binding_view_dimension: None,
             format: desc.format,
             usage: desc.usage,
         });
@@ -87,6 +88,7 @@ impl Texture {
             sample_count: 1,
             dimension: TextureDimension::D2,
             view_formats: &[],
+            texture_binding_view_dimension: None,
             format: desc.format,
             usage: desc.usage,
         });
@@ -168,6 +170,7 @@ impl Texture {
             sample_count: 1,
             dimension: TextureDimension::D2,
             view_formats: &[],
+            texture_binding_view_dimension: None,
             format: desc.format,
             usage: desc.usage,
         });

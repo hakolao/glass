@@ -195,6 +195,7 @@ impl DeviceContext {
             label: None,
             required_features: config.features,
             required_limits: config.limits.clone(),
+            default_queue: Default::default(),
             experimental_features: Default::default(),
             memory_hints: config.memory_hints.clone(),
             trace,
